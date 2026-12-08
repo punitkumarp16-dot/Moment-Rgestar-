@@ -1,0 +1,7 @@
+{
+  "name": "Digital Movement Register",
+  "description": "Professional official office movement register with digital signatures, Firestore persistence, dashboard, advanced filters, and professional A4 print & PDF/Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
